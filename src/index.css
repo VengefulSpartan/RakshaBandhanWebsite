@@ -1,0 +1,159 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-fredoka: 'Fredoka', cursive, sans-serif;
+    --font-caveat: 'Caveat', cursive, sans-serif;
+    --font-patrick: 'Patrick Hand', cursive, sans-serif;
+    --font-comic: 'Comic Neue', 'Comic Sans MS', cursive, sans-serif;
+    --font-calligraphy: 'Great Vibes', cursive, serif;
+    --font-award: 'Playfair Display', serif;
+  }
+
+  body {
+    font-family: var(--font-comic);
+    background-color: #F44336;
+    margin: 0;
+  }
+}
+
+/* Custom font utilities */
+.font-fredoka { font-family: var(--font-fredoka); }
+.font-caveat { font-family: var(--font-caveat); }
+.font-patrick { font-family: var(--font-patrick); }
+.font-comic { font-family: var(--font-comic); }
+.font-calligraphy { font-family: var(--font-calligraphy); }
+.font-award { font-family: var(--font-award); }
+
+/* Warm Organic / Cultural Gingham Checkered Picnic Blanket Pattern (60px by 60px) */
+.bg-cultural-gingham {
+  background-color: #F44336;
+  background-image: 
+    linear-gradient(90deg, rgba(255, 255, 255, 0.4) 50%, transparent 50%),
+    linear-gradient(rgba(255, 255, 255, 0.4) 50%, transparent 50%);
+  background-size: 60px 60px;
+}
+
+/* Warm Organic Paper Container */
+.paper-texture {
+  background-color: #FFF9F0;
+  box-shadow: 0 25px 50px -12px rgba(139, 29, 29, 0.25), inset 0 0 30px rgba(230, 81, 0, 0.03);
+}
+
+/* Tactile 3D Buttons with authentic bottom shadows matching the design */
+.btn-3d-green {
+  background-color: #4CAF50;
+  color: #ffffff;
+  box-shadow: 0 8px 0 #2E7D32, 0 12px 18px rgba(46, 125, 50, 0.25);
+  transition: all 0.15s ease-out;
+}
+.btn-3d-green:hover {
+  transform: translateY(2px);
+  box-shadow: 0 6px 0 #2E7D32, 0 8px 12px rgba(46, 125, 50, 0.2);
+}
+.btn-3d-green:active {
+  transform: translateY(6px);
+  box-shadow: 0 2px 0 #2E7D32, 0 4px 6px rgba(46, 125, 50, 0.15);
+}
+
+.btn-3d-red {
+  background-color: #F44336;
+  color: #ffffff;
+  box-shadow: 0 8px 0 #C62828, 0 12px 18px rgba(198, 40, 40, 0.25);
+  transition: all 0.15s ease-out;
+}
+.btn-3d-red:hover {
+  transform: translateY(2px);
+  box-shadow: 0 6px 0 #C62828, 0 8px 12px rgba(198, 40, 40, 0.2);
+}
+.btn-3d-red:active {
+  transform: translateY(6px);
+  box-shadow: 0 2px 0 #C62828, 0 4px 6px rgba(198, 40, 40, 0.15);
+}
+
+.btn-3d-orange {
+  background-color: #FF9800;
+  color: #ffffff;
+  box-shadow: 0 8px 0 #E65100, 0 12px 18px rgba(230, 81, 0, 0.25);
+  transition: all 0.15s ease-out;
+}
+.btn-3d-orange:hover {
+  transform: translateY(2px);
+  box-shadow: 0 6px 0 #E65100, 0 8px 12px rgba(230, 81, 0, 0.2);
+}
+.btn-3d-orange:active {
+  transform: translateY(6px);
+  box-shadow: 0 2px 0 #E65100, 0 4px 6px rgba(230, 81, 0, 0.15);
+}
+
+.btn-3d-saffron {
+  background-color: #E65100;
+  color: #ffffff;
+  box-shadow: 0 8px 0 #BF360C, 0 12px 18px rgba(191, 54, 12, 0.25);
+  transition: all 0.15s ease-out;
+}
+.btn-3d-saffron:hover {
+  transform: translateY(2px);
+  box-shadow: 0 6px 0 #BF360C, 0 8px 12px rgba(191, 54, 12, 0.2);
+}
+.btn-3d-saffron:active {
+  transform: translateY(6px);
+  box-shadow: 0 2px 0 #BF360C, 0 4px 6px rgba(191, 54, 12, 0.15);
+}
+
+/* Endless rotate keyframe for Page 2 */
+@keyframes rotateClockwise {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-rotate-infinite {
+  animation: rotateClockwise 3s linear infinite;
+}
+
+/* Gentle float */
+@keyframes gentleFloat {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-6px) rotate(1deg);
+  }
+}
+
+.animate-float {
+  animation: gentleFloat 3s ease-in-out infinite;
+}
+
+/* Gift shake on hover */
+@keyframes giftShake {
+  0% { transform: rotate(0deg); }
+  25% { transform: rotate(5deg) scale(1.06); }
+  75% { transform: rotate(-5deg) scale(1.06); }
+  100% { transform: rotate(0deg); }
+}
+
+.gift-box:hover .gift-box-inner {
+  animation: giftShake 0.5s infinite ease-in-out;
+}
+
+/* Washi tape */
+.washi-tape {
+  background: rgba(255, 213, 153, 0.75);
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+  backdrop-filter: blur(2px);
+}
+
+/* Clothesline peg */
+.clothes-peg {
+  width: 10px;
+  height: 24px;
+  background: #bcaaa4;
+  border-radius: 2px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+

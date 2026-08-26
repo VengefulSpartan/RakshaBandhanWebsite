@@ -1,0 +1,6 @@
+{
+  "name": "Raksha Bandhan Sibling Gift",
+  "description": "An interactive, playful Shinchan-themed Raksha Bandhan gift SPA with cute animations, gifts hub, best sister award, memories clothesline, and heartfelt letter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
